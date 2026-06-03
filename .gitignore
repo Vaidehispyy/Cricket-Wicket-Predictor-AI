@@ -1,0 +1,5 @@
+wicket_model.pkl
+*.pkl
+.venv/
+venv/
+__pycache__/
